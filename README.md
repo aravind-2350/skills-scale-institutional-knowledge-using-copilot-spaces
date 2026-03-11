@@ -1,7 +1,16 @@
-OctoAcme employs a structured, iterative approach to project management centered around clear roles, standardized workflows, and ongoing communication. Projects at OctoAcme begin with a well-defined initiation phase, involving the creation of a one-pager documenting the problem, objectives, success metrics, stakeholders, timeline, and major risks or dependencies. Once approved, initiatives move into planning, where teams conduct a kickoff, break down work into shippable increments, prioritize the backlog, estimate scope, define the Definition of Done (DoD), and create a release plan. All planning activities emphasize alignment across roles and the identification and tracking of risks and dependencies.
+# Scale institutional knowledge using Copilot Spaces
 
-Key project roles include Project Managers (PMs), Product Managers (PdMs), Developers, QA/Testing, and Stakeholders. The PM coordinates delivery, schedules, risk, and communication; the PdM owns the product vision and prioritization; Developers are responsible for implementation and testing; QA ensures features meet acceptance criteria; Stakeholders provide ongoing input and approvals. These clearly defined personas help ensure that responsibilities and communication flows are understood across teams.
+<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-Day-to-day execution employs agile rhythms such as daily standups focused on progress and blockers, weekly delivery syncs for updates and risk discussion, and regular demos or reviews at the end of each sprint or milestone. The workflow leverages project boards with defined columns (Backlog, Ready, In Progress, In Review, QA, Done) and a pull request (PR) process that encourages small, reviewable changes. Automated tests, linting, and security scans run in CI before merging, and PRs must include issue links and clear acceptance criteria. Bi-directional communication is reinforced through weekly PM+PdM syncs, stakeholder updates, and escalation paths for blockers and incidents.
+Hey aravind-2350!
 
-Quality assurance is integrated at each stage. New logic requires unit tests, integration tests are added where relevant, and critical flows are validated with end-to-end smoke tests before release. Manual QA is conducted when needed, and key metrics such as velocity, burndown, and success indicators are tracked with dashboards. Risks are managed via a living risk register, and retrospectives after each significant milestone or incident drive continuous improvement, with actionable items followed up in PM syncs. This comprehensive process ensures consistent, transparent, and high-quality project outcomes at OctoAcme.
+Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+
+Remember, it's self-paced so feel free to take a break! ☕️
+
+[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/aravind-2350/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
+
+---
+
+&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+
